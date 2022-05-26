@@ -52,8 +52,8 @@ The game must contain the following basic general features
 ## Game Walkthrough (46 Marks awarded in Testing)
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Limitation: game was created using Construct 2, an outdated software that is no longer being updated
+2. Limitation: game does not contain any sound or music, which can be added.
+3. Improvement: can add PowerUps to the game to bring more content to it.
+4. Improvement: game can be made using Construct3, a more updated software that has more features.
+5. Limitation: game does not have a start menu GUI that allows the players to begin the game by themselves.

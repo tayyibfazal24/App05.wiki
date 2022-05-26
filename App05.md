@@ -47,6 +47,7 @@ The game must contain the following basic general features
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 ## Screen Shots (16 Marks)
 ![Tayyib's Game](https://github.com/tayyibfazal24/App05/blob/master/Paddle.png)
+(https://github.com/tayyibfazal24/App05/blob/master/Midway%20screenshot.png)
 ## Game Walkthrough (46 Marks awarded in Testing)
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*

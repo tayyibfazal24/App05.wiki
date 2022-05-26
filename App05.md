@@ -48,6 +48,7 @@ The game must contain the following basic general features
 ## Screen Shots (16 Marks)
 ![Tayyib's Game](https://github.com/tayyibfazal24/App05/blob/master/Paddle.png)
 ![Tayyib's Game](https://github.com/tayyibfazal24/App05/blob/master/Midway%20screenshot.png)
+![Tayyib's Game](https://github.com/tayyibfazal24/App05/blob/master/Ending.png)
 ## Game Walkthrough (46 Marks awarded in Testing)
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*

@@ -35,13 +35,13 @@ The game must contain the following basic general features
 12. The game contains music
 
 # Game Use Case Diagram (20 Marks)
-*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
+![Game Use](https://github.com/tayyibfazal24/App05/blob/master/game%20use%20diagram.png)
 # Use Case Descriptions (20 Marks)
 ![UML Diagram](https://github.com/tayyibfazal24/App05/blob/master/Uml%20diagram.png)
 # Game Class Diagram (10 marks)
-*Game Class and Controllers: This must be reverse engineered after coding is completed*
+![Class and Controllers](https://github.com/tayyibfazal24/App05/blob/master/Class%20and%20Controllers.png)
 # Game Class Diagram (10 marks)
-*Sprites Inheritance: This must be reverse engineered after coding is completed*
+![Sprites](https://github.com/tayyibfazal24/App05/blob/master/Sprites.png)
 # Game Testing
 ## Example Finished Game
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
